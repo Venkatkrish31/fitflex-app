@@ -18,7 +18,7 @@ React.js, JavaScript, CSS
 
 1. Clone the repo:
    ```
-   git clone https://github.com/Venkatkrish31/fitness-app.git
+   git clone https://github.com/Venkatkrish31/fitflex-app.git
    ```
 2. Install dependencies: `npm install`
 3. Start the app: `npm start`
